@@ -70,6 +70,10 @@ public class GameManager : MonoBehaviour
         {
             SoundManager.Play("hit", 0.8f);
         }
+        if (playerHealth.Current > lastHealth)
+        {
+            SoundManager.Play("heal");
+        }
         lastHealth = playerHealth.Current;
     }
 

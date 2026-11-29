@@ -684,6 +684,52 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &517143493
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 517143495}
+  - component: {fileID: 517143494}
+  m_Layer: 0
+  m_Name: Music
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &517143494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 517143493}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b862de4e3eb194c3194d24492bf1c19a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MusicPlayer
+  music: {fileID: 8300000, guid: aa3a2d522f4ca4dbbb944a9e632fdfc3, type: 3}
+  volume: 0.4
+--- !u!4 &517143495
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 517143493}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.39567, y: 2.35147, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &519530485
 GameObject:
   m_ObjectHideFlags: 0
@@ -1250,6 +1296,7 @@ GameObject:
   - component: {fileID: 814669423}
   - component: {fileID: 814669422}
   - component: {fileID: 814669421}
+  - component: {fileID: 814669427}
   m_Layer: 3
   m_Name: Enemy (1)
   m_TagString: Untagged
@@ -1443,6 +1490,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &814669427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 814669420}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe868ac4891f74115a5be2ae9c666e0e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteAnimator
+  idleSpeed: 2
+  idleAmount: 0.03
+  walkSpeed: 14
+  walkAmount: 0.08
 --- !u!1 &891845620
 GameObject:
   m_ObjectHideFlags: 0
@@ -1898,6 +1961,7 @@ GameObject:
   - component: {fileID: 1100647613}
   - component: {fileID: 1100647612}
   - component: {fileID: 1100647611}
+  - component: {fileID: 1100647617}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -2088,6 +2152,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1100647617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1100647610}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe868ac4891f74115a5be2ae9c666e0e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteAnimator
+  idleSpeed: 2
+  idleAmount: 0.03
+  walkSpeed: 14
+  walkAmount: 0.08
 --- !u!1 &1107873118
 GameObject:
   m_ObjectHideFlags: 0
@@ -2693,6 +2773,7 @@ GameObject:
   - component: {fileID: 1560802359}
   - component: {fileID: 1560802358}
   - component: {fileID: 1560802357}
+  - component: {fileID: 1560802363}
   m_Layer: 3
   m_Name: Enemy (2)
   m_TagString: Untagged
@@ -2886,6 +2967,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1560802363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1560802356}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe868ac4891f74115a5be2ae9c666e0e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteAnimator
+  idleSpeed: 2
+  idleAmount: 0.03
+  walkSpeed: 14
+  walkAmount: 0.08
 --- !u!1 &1572152233
 GameObject:
   m_ObjectHideFlags: 0
@@ -3491,3 +3588,4 @@ SceneRoots:
   - {fileID: 1169859164}
   - {fileID: 1182144524}
   - {fileID: 1572152235}
+  - {fileID: 517143495}
